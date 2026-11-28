@@ -1,10 +1,10 @@
 {
-  "date": "2026-11-27",
+  "date": "2026-11-28",
   "results": [
     {
       "tool": "cursor",
-      "status": "same",
-      "chars": 15012
+      "status": "changed",
+      "chars": 15142
     },
     {
       "tool": "github-copilot",
@@ -24,7 +24,7 @@
     {
       "tool": "chatgpt-codex",
       "status": "changed",
-      "chars": 7465
+      "chars": 7482
     },
     {
       "tool": "replit",
@@ -34,7 +34,7 @@
     {
       "tool": "lovable",
       "status": "changed",
-      "chars": 3656
+      "chars": 3658
     },
     {
       "tool": "bolt-new",
@@ -88,12 +88,12 @@
     },
     {
       "tool": "qodo",
-      "status": "changed",
+      "status": "same",
       "chars": 8762
     },
     {
       "tool": "sourcegraph-amp",
-      "status": "changed",
+      "status": "same",
       "chars": 4458
     },
     {

@@ -1,0 +1,13 @@
+{
+  "tool": "claude-claude-code",
+  "date": "2026-12-01",
+  "url": "https://claude.com/pricing",
+  "price_lines": [
+    "-US$20/seat/month, billed annually, 20 seat minimum. Usage cost scales with model and task.",
+    "+US$20/seat/month + tax, billed annually, 20 seat minimum. Usage cost scales with model and task.",
+    "-is built for large businesses operating at scale. Pricing is $20 per seat per month plus usage billed at API rates, so cost scales with the models and tasks your team runs. Enterprise is billed annually and includes everything in Team plus advanced security and admin controls, including SCIM, audit logs, custom data retention, and role-based access. You can get started self-serve or",
+    "+is built for large businesses operating at scale. Pricing is $20 per seat per month + tax, plus usage billed at API rates, so cost scales with the models and tasks your team runs. Enterprise is billed annually and includes everything in Team plus advanced security and admin controls, including SCIM, audit logs, custom data retention, and role-based access. You can get started self-serve or"
+  ],
+  "all_lines": 13,
+  "reviewed": false
+}

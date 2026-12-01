@@ -1,0 +1,15 @@
+{
+  "tool": "base44",
+  "date": "2026-12-01",
+  "url": "https://base44.com/pricing",
+  "price_lines": [
+    "-43",
+    "+15",
+    "-47",
+    "+10",
+    "-35",
+    "+29"
+  ],
+  "all_lines": 10,
+  "reviewed": false
+}

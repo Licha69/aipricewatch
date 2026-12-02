@@ -1,0 +1,22 @@
+{
+  "tool": "windsurf",
+  "date": "2026-12-02",
+  "url": "https://windsurf.com/pricing",
+  "price_lines": [
+    "+$0",
+    "+$20",
+    "+PER MONTH",
+    "+$200",
+    "+PER MONTH",
+    "-Shared on-demand credits for up to 100 members",
+    "+Up to 150 per user",
+    "+2",
+    "+4",
+    "-Teams is self-serve at a flat $80/month.",
+    "+Pro and Max include a usage allowance that refreshes automatically: daily and weekly on Pro, weekly on Max. Teams has no per-member allowance: every member's usage draws from the team's shared on-demand credits. Cost per message varies based on the model used, the task size and complexity, and the reasoning required.",
+    "+On Pro and Max, once you use up your allowance you can keep working with on-demand credits, consumed at API pricing. On Teams, admins can top up the team's shared on-demand credits or turn on auto-reload at any time, and can cap each member's usage with up to 3 usage tiers.",
+    "+Teams is a flat $80/month for up to 100 members, with no per-seat price. The subscription is added to your team's shared on-demand credits each month, and any usage beyond that draws from on-demand credits that admins top up as needed."
+  ],
+  "all_lines": 163,
+  "reviewed": false
+}

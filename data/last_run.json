@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "results": [
     {
       "tool": "cursor",
-      "status": "changed",
+      "status": "same",
       "chars": 4164
     },
     {
@@ -14,7 +14,7 @@
     {
       "tool": "windsurf",
       "status": "changed",
-      "chars": 4277
+      "chars": 3905
     },
     {
       "tool": "claude-claude-code",
@@ -24,7 +24,7 @@
     {
       "tool": "chatgpt-codex",
       "status": "changed",
-      "chars": 7724
+      "chars": 7806
     },
     {
       "tool": "replit",
@@ -39,7 +39,7 @@
     {
       "tool": "bolt-new",
       "status": "changed",
-      "chars": 5480
+      "chars": 5093
     },
     {
       "tool": "v0",
@@ -48,8 +48,8 @@
     },
     {
       "tool": "tabnine",
-      "status": "same",
-      "chars": 4981
+      "status": "changed",
+      "chars": 5079
     },
     {
       "tool": "jetbrains-ai",
@@ -63,13 +63,13 @@
     },
     {
       "tool": "gemini-code-assist",
-      "status": "changed",
+      "status": "same",
       "chars": 5403
     },
     {
       "tool": "devin",
       "status": "changed",
-      "chars": 3901
+      "chars": 3905
     },
     {
       "tool": "zed",
@@ -78,7 +78,7 @@
     },
     {
       "tool": "warp",
-      "status": "changed",
+      "status": "same",
       "chars": 51924
     },
     {
@@ -88,7 +88,7 @@
     },
     {
       "tool": "qodo",
-      "status": "changed",
+      "status": "same",
       "chars": 8762
     },
     {
@@ -98,12 +98,12 @@
     },
     {
       "tool": "factory",
-      "status": "same",
-      "chars": 3115
+      "status": "changed",
+      "chars": 3106
     },
     {
       "tool": "base44",
-      "status": "changed",
+      "status": "same",
       "chars": 7381
     }
   ]

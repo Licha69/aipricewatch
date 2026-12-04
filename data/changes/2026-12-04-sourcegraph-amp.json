@@ -1,0 +1,15 @@
+{
+  "tool": "sourcegraph-amp",
+  "date": "2026-12-04",
+  "url": "https://ampcode.com/pricing",
+  "price_lines": [
+    "+$20 of Amp credits each month",
+    "+45,000 Orb minutes each month",
+    "-Shared billing and pooled credits",
+    "-Pooled credits only, no paid user seats",
+    "+What do Amp credits cover?",
+    "+Amp credits pay for Amp-served models from OpenAI, Anthropic, xAI, Google, and popular open models. They also cover usage that your subscriptions and keys never pay for, such as web search, reading web pages, image generation, dictation, and Puck voice calls. Megawatt includes $20 of credits each month and Gigawatt includes $200; after that, you buy more at list price."
+  ],
+  "all_lines": 87,
+  "reviewed": false
+}

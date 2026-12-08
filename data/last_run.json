@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-08",
   "results": [
     {
       "tool": "cursor",
@@ -13,18 +13,18 @@
     },
     {
       "tool": "windsurf",
-      "status": "same",
-      "chars": 3905
+      "status": "changed",
+      "chars": 4504
     },
     {
       "tool": "claude-claude-code",
-      "status": "same",
-      "chars": 24061
+      "status": "changed",
+      "chars": 24095
     },
     {
       "tool": "chatgpt-codex",
       "status": "changed",
-      "chars": 7675
+      "chars": 7679
     },
     {
       "tool": "replit",
@@ -33,12 +33,12 @@
     },
     {
       "tool": "lovable",
-      "status": "same",
-      "chars": 3633
+      "status": "changed",
+      "chars": 3632
     },
     {
       "tool": "bolt-new",
-      "status": "changed",
+      "status": "same",
       "chars": 5093
     },
     {
@@ -68,8 +68,8 @@
     },
     {
       "tool": "devin",
-      "status": "same",
-      "chars": 3905
+      "status": "changed",
+      "chars": 4504
     },
     {
       "tool": "zed",
@@ -103,7 +103,7 @@
     },
     {
       "tool": "base44",
-      "status": "changed",
+      "status": "same",
       "chars": 7360
     }
   ]

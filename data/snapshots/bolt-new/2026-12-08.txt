@@ -79,7 +79,6 @@ Website hosting
 Up to 1M web requests
 Unused tokens roll over to next month
 Custom domain support
-SEO boosting
 Unlimited databases
 Expanded database capacity
 Choice of database provider
@@ -88,7 +87,7 @@ Teams
 Popular
 $30
 /month
-Per member, billed monthly
+Per paid seat, billed monthly
 Everything in Pro, plus shared capacity and team controls for collaboration.
 Start a team
 You get everything in Pro, plus:
@@ -123,7 +122,12 @@ For tips to help your tokens go further, see
 Maximizing token efficiency
 .
 How do Teams plans work?
-Teams plans give you centralized billing, team settings, and a shared workspace for collaborating on Bolt projects. You pay per team member, and paid members get a monthly token allowance based on your plan. Tokens aren’t shared between members. You can also add free members who can view team projects. But since free members don’t get tokens, they can’t send prompts.
+Teams plans give you centralized billing, team settings, and a shared workspace for collaborating on Bolt projects. You pay for each paid seat, and each paid seat gets a monthly token allowance based on your plan. Tokens aren’t shared between members.
+Can team members use Bolt without a paid seat?
+Yes. Members without a paid seat prompt with their free token allowance: 1 million tokens a month, with a daily limit of 300,000. Each person has one free token allowance, shared across their personal workspace and every team where they don’t have a paid seat.
+On any team, only 3 members can use their free token allowance. On a team with a paid plan, they’re the first 3 members to join who don’t have a paid seat. On a team without a paid plan, they’re the first 3 people to join, counting the owner. Pending invites don’t count. Other members without a paid seat can view the team’s projects but can’t prompt. If one of the 3 leaves or is removed, their spot opens up at the start of the next billing period, or the next calendar month if the team has never had a paid plan.
+Do I need to buy a paid seat for everyone on my team?
+No. Members with a paid seat build with their monthly tokens. The first 3 members without a paid seat can build on a project using their free token allowance. Anyone else needs a paid seat to build. If the paid plan ends, only the first 3 members to join the team can build on a project.
 Do tokens roll over from month to month?
 On paid plans, yes. Unused tokens from your monthly allowance stay in your balance for up to two months, as long as your paid subscription is active. Free plan tokens don’t roll over. To see how token rollover works with examples, check the
 Token rollover FAQs

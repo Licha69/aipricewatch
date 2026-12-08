@@ -14,17 +14,17 @@
     {
       "tool": "windsurf",
       "status": "changed",
-      "chars": 4504
+      "chars": 4511
     },
     {
       "tool": "claude-claude-code",
-      "status": "changed",
+      "status": "same",
       "chars": 24095
     },
     {
       "tool": "chatgpt-codex",
       "status": "changed",
-      "chars": 7679
+      "chars": 7659
     },
     {
       "tool": "replit",
@@ -34,12 +34,12 @@
     {
       "tool": "lovable",
       "status": "changed",
-      "chars": 3632
+      "chars": 3633
     },
     {
       "tool": "bolt-new",
-      "status": "same",
-      "chars": 5093
+      "status": "changed",
+      "chars": 6133
     },
     {
       "tool": "v0",
@@ -58,8 +58,8 @@
     },
     {
       "tool": "amazon-q-developer",
-      "status": "same",
-      "chars": 17587
+      "status": "changed",
+      "chars": 17613
     },
     {
       "tool": "gemini-code-assist",
@@ -69,7 +69,7 @@
     {
       "tool": "devin",
       "status": "changed",
-      "chars": 4504
+      "chars": 4511
     },
     {
       "tool": "zed",

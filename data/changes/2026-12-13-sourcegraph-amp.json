@@ -1,0 +1,11 @@
+{
+  "tool": "sourcegraph-amp",
+  "date": "2026-12-13",
+  "url": "https://ampcode.com/pricing",
+  "price_lines": [
+    "-Students and teachers can get Megawatt for $10 per month. Learn about the Education Discount.",
+    "+Students and teachers can get Megawatt for $10 per month. Learn about the education discount."
+  ],
+  "all_lines": 16,
+  "reviewed": false
+}

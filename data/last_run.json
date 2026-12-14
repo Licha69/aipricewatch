@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "results": [
     {
       "tool": "cursor",
@@ -23,22 +23,22 @@
     },
     {
       "tool": "chatgpt-codex",
-      "status": "changed",
+      "status": "same",
       "chars": 7668
     },
     {
       "tool": "replit",
-      "status": "changed",
+      "status": "same",
       "chars": 2577
     },
     {
       "tool": "lovable",
       "status": "changed",
-      "chars": 3619
+      "chars": 3615
     },
     {
       "tool": "bolt-new",
-      "status": "changed",
+      "status": "same",
       "chars": 6133
     },
     {
@@ -54,7 +54,7 @@
     {
       "tool": "jetbrains-ai",
       "status": "changed",
-      "chars": 4058
+      "chars": 4057
     },
     {
       "tool": "amazon-q-developer",
@@ -93,7 +93,7 @@
     },
     {
       "tool": "sourcegraph-amp",
-      "status": "changed",
+      "status": "same",
       "chars": 5625
     },
     {

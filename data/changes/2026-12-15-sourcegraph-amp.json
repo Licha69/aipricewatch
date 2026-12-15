@@ -1,0 +1,12 @@
+{
+  "tool": "sourcegraph-amp",
+  "date": "2026-12-15",
+  "url": "https://ampcode.com/pricing",
+  "price_lines": [
+    "+20",
+    "+50",
+    "+100"
+  ],
+  "all_lines": 5,
+  "reviewed": false
+}

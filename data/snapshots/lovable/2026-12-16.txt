@@ -1,7 +1,8 @@
 Skip to main content
-We use cookies to enhance your development experience and keep your data secure. Privacy Policy · Cookie Policy
+We use cookies to enhance your development experience and keep your data secure. Privacy Policy
+Accept all
 Manage preferences
-OK
+Reject all
 Solutions
 Resources
 Community
@@ -25,6 +26,7 @@ Free grants
 Unlimited collaborators
 5 lovable.app domains
 Invite-only publishing
+SSO
 Cloud
 Community support
 Pro
@@ -42,6 +44,7 @@ On-demand credit top-ups
 Unlimited lovable.app domains
 Custom domains
 User roles & permissions
+SSO
 Per-member credit limits
 Remove the Lovable badge
 Email support
@@ -59,7 +62,6 @@ Everything in Pro, plus
 Team workspace
 Role-based access
 Workspace publish
-SSO
 Security center
 Design templates
 Priority support
@@ -113,7 +115,7 @@ Where can I find out more?
 Related articles
 Plans and credits
 Ready to bring your idea to life?
-Ask Lovable to create a blog about...
+Ask Lovable to create a blog
 Build
 Product
 Pricing

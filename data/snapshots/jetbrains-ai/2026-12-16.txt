@@ -40,7 +40,7 @@ Codex
 Gemini
 Unlimited AI completion in JetBrains IDEs
 10 monthly AI credits
-$100.00
+US $100.00
 /per user, per year
 Buy
 Top up credits
@@ -53,7 +53,7 @@ Codex
 Gemini
 Unlimited AI completion in JetBrains IDEs
 35 monthly AI credits
-$300.00
+US $300.00
 /per user, per year
 Buy
 Top up credits
@@ -156,7 +156,7 @@ Brand Assets
 Merchandise
 Trust Center
 Country:
-United States
+Canada
 English
 Privacy and Security
 Privacy Notice

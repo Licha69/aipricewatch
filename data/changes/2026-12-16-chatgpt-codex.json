@@ -1,0 +1,21 @@
+{
+  "tool": "chatgpt-codex",
+  "date": "2026-12-16",
+  "url": "https://chatgpt.com/pricing",
+  "price_lines": [
+    "-$0",
+    "+CA$0",
+    "-$8",
+    "+CA$11",
+    "-$20",
+    "+CA$25",
+    "-$100",
+    "+CA$136",
+    "-Up to $500 in monthly API credits to build your own apps and agents.****",
+    "+Up to CA$680 in monthly API credits to build your own apps and agents.****",
+    "-$100 with Pro 100, $200 with Pro 200, or $500 with Pro 500.****",
+    "+CA$136 with Pro 100, CA$250 with Pro 200, or CA$680 with Pro 500.****"
+  ],
+  "all_lines": 18,
+  "reviewed": false
+}

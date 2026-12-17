@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "results": [
     {
       "tool": "cursor",
@@ -8,7 +8,7 @@
     },
     {
       "tool": "github-copilot",
-      "status": "changed",
+      "status": "same",
       "chars": 43232
     },
     {
@@ -24,21 +24,21 @@
     {
       "tool": "chatgpt-codex",
       "status": "changed",
-      "chars": 7807
+      "chars": 7602
     },
     {
       "tool": "replit",
       "status": "changed",
-      "chars": 2864
+      "chars": 2577
     },
     {
       "tool": "lovable",
       "status": "changed",
-      "chars": 3613
+      "chars": 3619
     },
     {
       "tool": "bolt-new",
-      "status": "changed",
+      "status": "same",
       "chars": 5502
     },
     {
@@ -54,12 +54,12 @@
     {
       "tool": "jetbrains-ai",
       "status": "changed",
-      "chars": 4056
+      "chars": 4069
     },
     {
       "tool": "amazon-q-developer",
-      "status": "same",
-      "chars": 17633
+      "status": "changed",
+      "chars": 17626
     },
     {
       "tool": "gemini-code-assist",
@@ -78,8 +78,8 @@
     },
     {
       "tool": "warp",
-      "status": "same",
-      "chars": 51980
+      "status": "changed",
+      "chars": 44836
     },
     {
       "tool": "augment-code",

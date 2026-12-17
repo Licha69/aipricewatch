@@ -1,0 +1,10 @@
+{
+  "tool": "warp",
+  "date": "2026-12-17",
+  "url": "https://www.warp.dev/pricing",
+  "price_lines": [
+    "-free Factories credits"
+  ],
+  "all_lines": 10,
+  "reviewed": false
+}

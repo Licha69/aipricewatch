@@ -1,0 +1,14 @@
+{
+  "tool": "warp",
+  "date": "2026-12-18",
+  "url": "https://www.warp.dev/pricing",
+  "price_lines": [
+    "-13",
+    "-12",
+    "-14",
+    "-2",
+    "-2"
+  ],
+  "all_lines": 15,
+  "reviewed": false
+}

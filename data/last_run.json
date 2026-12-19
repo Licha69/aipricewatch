@@ -1,15 +1,15 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "results": [
     {
       "tool": "cursor",
-      "status": "changed",
+      "status": "same",
       "chars": 4197
     },
     {
       "tool": "github-copilot",
-      "status": "same",
-      "chars": 43232
+      "status": "changed",
+      "chars": 43168
     },
     {
       "tool": "windsurf",
@@ -18,13 +18,13 @@
     },
     {
       "tool": "claude-claude-code",
-      "status": "changed",
+      "status": "same",
       "chars": 24502
     },
     {
       "tool": "chatgpt-codex",
-      "status": "same",
-      "chars": 7602
+      "status": "changed",
+      "chars": 7629
     },
     {
       "tool": "replit",
@@ -33,13 +33,13 @@
     },
     {
       "tool": "lovable",
-      "status": "same",
-      "chars": 3619
+      "status": "changed",
+      "chars": 3614
     },
     {
       "tool": "bolt-new",
-      "status": "same",
-      "chars": 5502
+      "status": "changed",
+      "chars": 6133
     },
     {
       "tool": "v0",
@@ -78,7 +78,7 @@
     },
     {
       "tool": "warp",
-      "status": "changed",
+      "status": "same",
       "chars": 44731
     },
     {
@@ -98,7 +98,7 @@
     },
     {
       "tool": "factory",
-      "status": "changed",
+      "status": "same",
       "chars": 4040
     },
     {

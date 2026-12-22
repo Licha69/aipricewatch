@@ -1,0 +1,14 @@
+{
+  "tool": "sourcegraph-amp",
+  "date": "2026-12-22",
+  "url": "https://ampcode.com/pricing",
+  "price_lines": [
+    "+Use Amp credits",
+    "+Use Amp credits",
+    "-45,000 Orb minutes each month",
+    "+45,000 orb minutes each month",
+    "+Use Amp credits"
+  ],
+  "all_lines": 24,
+  "reviewed": false
+}

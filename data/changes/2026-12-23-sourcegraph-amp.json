@@ -1,0 +1,15 @@
+{
+  "tool": "sourcegraph-amp",
+  "date": "2026-12-23",
+  "url": "https://ampcode.com/pricing",
+  "price_lines": [
+    "+$20/mo.",
+    "+$50/mo.",
+    "+$100/mo.",
+    "+$200/mo.",
+    "+Amp-hosted Pay as you go 45,000 min/mo. 112,500 min/mo. 225,000 min/mo. 480,000 min/mo. Billed per member Custom rates",
+    "+Amp credits List price $20/mo. included $50/mo. included $100/mo. included $200/mo. included Billed per member Custom rates"
+  ],
+  "all_lines": 91,
+  "reviewed": false
+}

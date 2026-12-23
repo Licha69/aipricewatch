@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "results": [
     {
       "tool": "cursor",
@@ -13,12 +13,12 @@
     },
     {
       "tool": "windsurf",
-      "status": "changed",
+      "status": "same",
       "chars": 4641
     },
     {
       "tool": "claude-claude-code",
-      "status": "changed",
+      "status": "same",
       "chars": 24807
     },
     {
@@ -34,11 +34,11 @@
     {
       "tool": "lovable",
       "status": "changed",
-      "chars": 3619
+      "chars": 3616
     },
     {
       "tool": "bolt-new",
-      "status": "changed",
+      "status": "same",
       "chars": 6133
     },
     {
@@ -63,12 +63,12 @@
     },
     {
       "tool": "gemini-code-assist",
-      "status": "same",
-      "chars": 5403
+      "status": "changed",
+      "chars": 5410
     },
     {
       "tool": "devin",
-      "status": "changed",
+      "status": "same",
       "chars": 4641
     },
     {
@@ -94,17 +94,17 @@
     {
       "tool": "sourcegraph-amp",
       "status": "changed",
-      "chars": 5675
+      "chars": 8090
     },
     {
       "tool": "factory",
-      "status": "same",
-      "chars": 4040
+      "status": "changed",
+      "chars": 4061
     },
     {
       "tool": "base44",
-      "status": "same",
-      "chars": 7372
+      "status": "changed",
+      "chars": 8832
     }
   ]
 }

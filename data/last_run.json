@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "results": [
     {
       "tool": "cursor",
@@ -34,7 +34,7 @@
     {
       "tool": "lovable",
       "status": "changed",
-      "chars": 3616
+      "chars": 3605
     },
     {
       "tool": "bolt-new",
@@ -63,7 +63,7 @@
     },
     {
       "tool": "gemini-code-assist",
-      "status": "changed",
+      "status": "same",
       "chars": 5410
     },
     {
@@ -93,17 +93,17 @@
     },
     {
       "tool": "sourcegraph-amp",
-      "status": "changed",
+      "status": "same",
       "chars": 8090
     },
     {
       "tool": "factory",
-      "status": "changed",
+      "status": "same",
       "chars": 4061
     },
     {
       "tool": "base44",
-      "status": "changed",
+      "status": "same",
       "chars": 8832
     }
   ]

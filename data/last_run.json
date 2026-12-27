@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "results": [
     {
       "tool": "cursor",
@@ -34,12 +34,12 @@
     {
       "tool": "lovable",
       "status": "changed",
-      "chars": 3619
+      "chars": 3612
     },
     {
       "tool": "bolt-new",
       "status": "changed",
-      "chars": 6133
+      "chars": 5502
     },
     {
       "tool": "v0",
@@ -53,7 +53,7 @@
     },
     {
       "tool": "jetbrains-ai",
-      "status": "changed",
+      "status": "same",
       "chars": 4069
     },
     {

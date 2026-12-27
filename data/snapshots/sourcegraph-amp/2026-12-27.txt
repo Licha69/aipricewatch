@@ -1,0 +1,229 @@
+Chronicle
+Docs
+Using Amp
+Models
+Pricing
+About
+Search docs...
+Ctrl+K
+Sign In
+Start
+Pricing
+Start free. Scale your orbs and team.
+Hobby
+Free
+The full Amp experience:
+Use tokens from anywhere
+Use your ChatGPT, Claude & other subs
+Use your own providers (BYOK)
+Use Amp credits
+Pay-as-you-go for Amp-hosted orbs
+Unlimited self-hosted orbs & runners, free
+Orbs, Puck, Portals, Spaces, Boxes, Mac Satellites, and more
+Public/private repositories
+Sign Up
+Individual
+$20∕mo.
+Megawatt
+20
+Megawatt 50
+50
+Megawatt 100
+100
+Gigawatt
+Everything in Hobby, plus:
+Use tokens from anywhere
+Use your ChatGPT, Claude & other subs
+Use your own providers (BYOK)
+Use Amp credits
+$20 of Amp credits each month
+45,000 orb minutes each month
+Unlimited repositories
+Your own domains for Portals
+Get Megawatt
+Teams
+No extra charge
+Each member's tier, plus:
+Use tokens from anywhere
+Use your ChatGPT, Claude & other subs
+Use your own providers (BYOK)
+Use Amp credits
+Mix individual plans
+SAML/OIDC SSO
+Service accounts
+Multiplayer and sharing across your workspace
+Shared billing and admin controls
+Standard Terms of Service
+Create a Workspace
+Enterprise
+Custom
+All Teams features, plus:
+SCIM, audit logs, and SIEM integration
+Network, MCP, and IP controls
+Priority support and FDE access
+Custom rates for orbs and inference
+MSA, DPA, and custom terms available
+Contact Us
+Compare all plan details
+Compare Plans
+Feature
+Hobby
+Free
+Megawatt
+$20/mo.
+Megawatt 50
+$50/mo.
+Megawatt 100
+$100/mo.
+Gigawatt
+$200/mo.
+Teams
+No extra charge
+Enterprise
+Custom
+Best for
+Trying Amp and paying only for what you use
+The majority of daily Amp users
+Daily use that outgrows Megawatt
+Heavy daily use across multiple agents
+Outliers who run many agents all day, every day
+Teams that share threads, billing, and SAML/OIDC SSO
+Companies with 150+ employees that need custom contracts and controls
+Orbs
+Amp-hosted Pay as you go 45,000 min/mo. 112,500 min/mo. 225,000 min/mo. 480,000 min/mo. Billed per member Custom rates
+Self-hosted Free Free Free Free Free Free Custom rates
+Inference
+Amp credits List price $20/mo. included $50/mo. included $100/mo. included $200/mo. included Billed per member Custom rates
+External subs ✓
+No Amp fees
+✓
+No Amp fees
+✓
+No Amp fees
+✓
+No Amp fees
+✓
+No Amp fees
+✓
+No Amp fees
+✓
+No Amp fees
+BYOK ✓
+No Amp fees
+✓
+No Amp fees
+✓
+No Amp fees
+✓
+No Amp fees
+✓
+No Amp fees
+✓
+No Amp fees
+✓
+Custom rates
+Features
+Orbs ✓ ✓ ✓ ✓ ✓ ✓ ✓
+Native apps ✓ ✓ ✓ ✓ ✓ ✓ ✓
+Puck ✓ ✓ ✓ ✓ ✓ ✓ ✓
+Portals ✓ ✓ ✓ ✓ ✓ ✓ ✓
+Custom Portal domains — ✓ ✓ ✓ ✓ Requires a paid member ✓
+Spaces Personal Personal Personal Personal Personal Personal + shared Personal + shared
+Boxes Personal Personal Personal Personal Personal Personal + workspace Personal + workspace
+Automations ✓ ✓ ✓ ✓ ✓ ✓ ✓
+Plugins and models ✓ ✓ ✓ ✓ ✓ ✓ ✓
+Repository hosting Public/private repos 1 GB / 10 GB transfer 2.5 GB / 25 GB transfer 5 GB / 50 GB transfer 10 GB / 100 GB transfer Per member Custom
+Multiplayer — — — — — ✓ ✓
+Shared threads, Portals, plugins, and skills — — — — — ✓ ✓
+Workspace
+SAML/OIDC SSO n/a n/a n/a n/a n/a Requires a paid member ✓
+Service accounts n/a n/a n/a n/a n/a Requires a paid member ✓
+SCIM directory sync n/a n/a n/a n/a n/a — ✓
+Workspace groups n/a n/a n/a n/a n/a — ✓
+Audit logs n/a n/a n/a n/a n/a — ✓
+SIEM integration n/a n/a n/a n/a n/a — ✓
+Network controls n/a n/a n/a n/a n/a — ✓
+MCP controls n/a n/a n/a n/a n/a — ✓
+IP allowlisting n/a n/a n/a n/a n/a — ✓
+Spend limits and reporting n/a n/a n/a n/a n/a — ✓
+Higher resource quotas and rate limits n/a n/a n/a n/a n/a — ✓
+Support
+Priority support and invoicing — — — — — — ✓
+FDE access — — — — — — ✓
+Terms
+Agreement Standard ToS Standard ToS Standard ToS Standard ToS Standard ToS Standard ToS MSA, DPA, and custom terms available
+Included in Every Plan
+Orbs
+Every agent gets its own cloud computer.
+Build Anywhere
+Native apps for iOS, Android, Mac, Windows, and Linux.
+Puck
+A meta-agent for managing your other agents.
+Portals
+A live URL for whatever runs in an Orb.
+Spaces
+One agent coordinates a fleet of threads.
+Boxes
+Always-on computers for the internal apps you build.
+Automations
+Agents wake on schedules, webhooks, CI, Linear, and Slack.
+Plugins and Models
+Extend Amp, and use frontier models from several labs.
+Questions & Answers
+Can I use Amp without a monthly tier?
+Yes. Hobby has no monthly fee, and you can use your own model subscription or key and buy Amp credits as needed. An Amp paid tier gives you a big discount on orbs and includes Amp credits that you can use on any model.
+What am I paying for?
+A paid Amp tier includes orbin' time (minutes of orbs, our machines in the cloud that run your agents) and Amp credits (which you can use for inference on all models).
+What is an orb, and how do orb minutes work?
+An orb is a cloud computer where Amp can work remotely. We count minutes while an orb is running and stop when it automatically pauses while idle.
+Self-hosted orbs, which run on your own infrastructure, are free on Hobby, Individual, and Teams and don't use orb minutes. Enterprise pays for Amp-hosted and self-hosted orbs by the minute at custom rates.
+Can I use my own subscriptions or API keys?
+Yes, and we encourage it. Connect a ChatGPT, Claude, or Grok subscription, or bring your own API keys (BYOK) from OpenAI, Anthropic, xAI, Google, Amazon Bedrock, Microsoft Foundry, OpenRouter, and more. On every plan, Amp adds no fees to tokens from your subscriptions. On Hobby, Individual, and Teams, your own API keys have no Amp fees or limits either; on Enterprise, custom rates apply to them. Your provider's charges and limits still apply. See Model Routing to set up a connection.
+What do Amp credits cover?
+Amp credits pay for Amp-served models from OpenAI, Anthropic, xAI, Google, and popular open models. They also cover usage that your subscriptions and keys never pay for, such as web search, reading web pages, image generation, dictation, and Puck voice calls. Megawatt includes $20 of credits each month and Gigawatt includes $200; after that, you buy more at list price.
+Does creating a workspace cost extra?
+No. A team workspace has no extra fee, and each member can stay on Hobby or use a paid tier. Some workspace features, such as SAML/OIDC SSO, require the workspace to have at least one member on a paid tier.
+What happens when my orb minutes run out?
+You can keep using Amp by upgrading to a higher paid tier or buying more credits. See Orb pricing.
+How do I cancel?
+Cancel any time in your user settings. Your paid tier stays active until the end of its current monthly period.
+Is there an education discount?
+Students and teachers can get Megawatt for $10 per month. Learn about the education discount.
+Is there an upload limit?
+Yes. Uploads have a daily and a monthly limit:
+Hobby: 1 GiB a day and 3 GiB a month
+Paid tiers and Enterprise: 30 GiB a day and 100 GiB a month, including a tier your workspace pays for
+Everything uploaded to your threads counts, whether you attach it or the agent uploads it, such as screenshots, recordings, and published files. A failed or canceled upload still counts, and deleting a file does not give its quota back.
+The daily limit resets at 00:00 UTC. The monthly limit resets at 00:00 UTC on the first day of each calendar month, not on your billing date.
+What kinds of data retention and security commitments do I get?
+All users and workspaces, not just Enterprise, are covered by our zero and minimal data retention policy. See our Security Reference for more information, including about our SOC 2 Type 2 certification.
+Can we sign an MSA or DPA?
+On Enterprise, yes: we can sign an MSA, a DPA, and custom terms. Contact us to start. Hobby, Individual, and Teams use our standard Terms of Service.
+Other questions?
+For general help with Amp, post on X and mention @AmpCode, or email amp-devs@ampcode.com.
+All Systems Operational
+Security
+Privacy Policy
+Terms of Service
+Your Privacy Choices
+Product
+Download App
+Start
+Sign In
+Docs
+What Are Orbs?
+Models
+Pricing
+Resources
+About
+Contact Us
+Chronicle
+Notes
+Podcast
+Press Kit
+Guides
+How to Build an Agent
+Using Amp
+Community
+𝕏 @ampcode
+YouTube

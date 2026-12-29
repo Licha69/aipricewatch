@@ -1,0 +1,26 @@
+{
+  "tool": "warp",
+  "date": "2026-12-29",
+  "url": "https://www.warp.dev/pricing",
+  "price_lines": [
+    "-$0",
+    "-/month",
+    "-Monthly",
+    "-$20",
+    "-/month",
+    "-$20 of agent usage included each month at API rates",
+    "-Additional AI usage is shared across your team, rolls over to future billing cycles, and is valid for 12 months.",
+    "-Monthly",
+    "-$200",
+    "-/month",
+    "-$200 of agent usage included each month (10\u00d7 Build)",
+    "-Additional AI usage is shared across your team, rolls over to future billing cycles, and is valid for 12 months.",
+    "-Monthly",
+    "-$50",
+    "-/user /month",
+    "-$20 of agent usage included per seat each month at API rates",
+    "-Cloud and local agent usage is allocated per seat at API rates. Different models and actions have different costs."
+  ],
+  "all_lines": 124,
+  "reviewed": false
+}

@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "results": [
     {
       "tool": "cursor",
@@ -33,13 +33,13 @@
     },
     {
       "tool": "lovable",
-      "status": "same",
-      "chars": 3619
+      "status": "changed",
+      "chars": 3612
     },
     {
       "tool": "bolt-new",
       "status": "changed",
-      "chars": 5502
+      "chars": 6133
     },
     {
       "tool": "v0",
@@ -78,7 +78,7 @@
     },
     {
       "tool": "warp",
-      "status": "changed",
+      "status": "same",
       "chars": 38958
     },
     {
@@ -93,8 +93,8 @@
     },
     {
       "tool": "sourcegraph-amp",
-      "status": "same",
-      "chars": 8090
+      "status": "changed",
+      "chars": 8096
     },
     {
       "tool": "factory",

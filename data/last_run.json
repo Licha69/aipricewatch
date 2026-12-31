@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "results": [
     {
       "tool": "cursor",
@@ -34,11 +34,11 @@
     {
       "tool": "lovable",
       "status": "changed",
-      "chars": 3612
+      "chars": 3617
     },
     {
       "tool": "bolt-new",
-      "status": "changed",
+      "status": "same",
       "chars": 6133
     },
     {
@@ -94,7 +94,7 @@
     {
       "tool": "sourcegraph-amp",
       "status": "changed",
-      "chars": 8096
+      "chars": 8097
     },
     {
       "tool": "factory",

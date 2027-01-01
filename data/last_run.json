@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "results": [
     {
       "tool": "cursor",
-      "status": "same",
+      "status": "changed",
       "chars": 4197
     },
     {
       "tool": "github-copilot",
-      "status": "same",
+      "status": "changed",
       "chars": 43168
     },
     {
@@ -23,18 +23,18 @@
     },
     {
       "tool": "chatgpt-codex",
-      "status": "same",
+      "status": "changed",
       "chars": 7629
     },
     {
       "tool": "replit",
-      "status": "same",
+      "status": "changed",
       "chars": 2577
     },
     {
       "tool": "lovable",
       "status": "changed",
-      "chars": 3617
+      "chars": 3614
     },
     {
       "tool": "bolt-new",
@@ -48,13 +48,13 @@
     },
     {
       "tool": "tabnine",
-      "status": "same",
+      "status": "changed",
       "chars": 5058
     },
     {
       "tool": "jetbrains-ai",
-      "status": "same",
-      "chars": 4069
+      "status": "changed",
+      "chars": 4070
     },
     {
       "tool": "amazon-q-developer",
@@ -83,7 +83,7 @@
     },
     {
       "tool": "augment-code",
-      "status": "same",
+      "status": "changed",
       "chars": 8265
     },
     {
@@ -93,17 +93,17 @@
     },
     {
       "tool": "sourcegraph-amp",
-      "status": "changed",
+      "status": "same",
       "chars": 8097
     },
     {
       "tool": "factory",
-      "status": "same",
+      "status": "changed",
       "chars": 4061
     },
     {
       "tool": "base44",
-      "status": "same",
+      "status": "changed",
       "chars": 8832
     }
   ]

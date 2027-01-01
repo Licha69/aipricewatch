@@ -1,0 +1,11 @@
+{
+  "tool": "augment-code",
+  "date": "2027-01-01",
+  "url": "https://www.augmentcode.com/pricing",
+  "price_lines": [
+    "-2026",
+    "+2027"
+  ],
+  "all_lines": 2,
+  "reviewed": false
+}

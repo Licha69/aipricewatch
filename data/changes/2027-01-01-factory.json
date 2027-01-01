@@ -1,0 +1,11 @@
+{
+  "tool": "factory",
+  "date": "2027-01-01",
+  "url": "https://factory.ai/pricing",
+  "price_lines": [
+    "-2026",
+    "+2027"
+  ],
+  "all_lines": 2,
+  "reviewed": false
+}
